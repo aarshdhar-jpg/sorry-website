@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Apology ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg,#ffdce8,#f8c4d9,#eac9f4);
+  min-height: 100vh;
+  color: #743d58;
+  overflow-x: hidden;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  text-align: center;
+}
+
+#questionScreen {
+  overflow: hidden;
+}
+
+.content {
+  width: 100%;
+  max-width: 480px;
+}
+
+.heart {
+  font-size: 65px;
+  animation: heartbeat 1.3s infinite;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(30px,8vw,43px);
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  font-family: Arial,sans-serif;
+  font-size: 15px;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  padding: 16px 28px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+#yesBtn {
+  background: #ec6799;
+  color: white;
+  box-shadow: 0 7px 20px #dc82a477;
+}
+
+#noBtn {
+  background: white;
+  color: #a64d76;
+}
+
+#noMessage {
+  display: none;
+  margin-top: 25px;
+  font-family: Arial,sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#letterScreen {
+  display: none;
+  min-height: 100vh;
+  padding: 55px 20px;
+}
+
+.letter {
+  background: rgba(255,255,255,.88);
+  padding: 45px 35px;
+  border-radius: 25px;
+  max-width: 750px;
+  width: 100%;
+  min-height: 80vh;
+  margin: auto;
+  box-shadow: 0 12px 40px #b76c9140;
+  animation: appear .9s ease;
+  text-align: left;
+}
+
+.letter h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+.letter p {
+  font-family: Arial,sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.signature {
+  text-align: right;
+  font-family: Georgia,serif !important;
+  font-size: 20px !important;
+  color: #d65e91;
+}
+
+.end {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 25px;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 6s linear forwards;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media(max-width:480px) {
+  .letter {padding: 30px 22px;}
+  button {padding: 15px 23px;}
+}
+</style>
+</head>
+
+<body>
+
+<section class="screen" id="questionScreen">
+  <div class="content">
+
+    <div class="heart">💗</div>
+
+    <h1>Will you forgive me?</h1>
+
+    <p class="subtitle">
+      I know things aren't perfect right now...
+      but I have something to tell you. 🥺
+    </p>
+
+    <div class="buttons">
+      <button id="yesBtn" onclick="sayYes()">
+        Yes ❤️
+      </button>
+
+      <button id="noBtn" onclick="sayNo()">
+        No 😭
+      </button>
+    </div>
+
+    <p id="noMessage">
+      Esaaaa abb geetaa ese nhi hote gussa T^T
+    </p>
+
+  </div>
+</section>
+
+
+<section id="letterScreen">
+
+  <div class="letter">
+
+    <h2>I'm Sorry 💌</h2>
+
+    <p>
+      awoo geeta me really realllyy beryy sorry me a acha bacha
+      mai bas ese hi mazak mazak me gali dedeta hu ya aapko bol deta hu
+      ki mat kro bat but me do not mean itt me to chota bacha na ^-^
+    </p>
+
+    <p>
+      aur like seriously mai firse kabhi nhi dunga gali kabhii nhiii
+      i love u geeta and i dont want to lose u
+    </p>
+
+    <p>
+      u were one of the biggest blessing of mah life and i want it to last forever
+      im really grateful that i have u
+    </p>
+
+    <p>
+      aur h ese gussa mat hua kroo please me love uuu ❤️
+    </p>
+
+    <p>
+      i promise u ki mai ese kuch nhi kruunga ki tum gussa ho jao
+      but like thoda gussa chalta h na? i jst love u more than any damn
+      thing in this world or outside and i want u to know it aur ha mere hath
+      tuth gay ha yeh banate banate toh firse gussa na hona ab thak
+      gya hu aur ha im sorry ^-^ man jao ❤️
+    </p>
+
+    <p class="signature">
+      Yours,<br>
+      Aarsh ^-^ ❤️
+    </p>
+
+    <div class="end">🧸💗🌷</div>
+
+  </div>
+
+</section>
+
+
+<script>
+
+let yesSize = 1;
+let noClicks = 0;
+
+function sayNo() {
+
+  noClicks++;
+
+  yesSize += 0.15;
+
+  document.getElementById("yesBtn").style.transform =
+    `scale(${yesSize})`;
+
+  const noBtn = document.getElementById("noBtn");
+
+  const messages = [
+    "Not yet? 😭",
+    "Are you sure? 🥺",
+    "I'll give you time ❤️",
+    "Still thinking? 💗"
+  ];
+
+  noBtn.innerText =
+    messages[Math.min(noClicks-1,messages.length-1)];
+
+  document.getElementById("noMessage").style.display = "block";
+
+}
+
+function sayYes() {
+
+  document.getElementById("questionScreen").style.display = "none";
+
+  document.getElementById("letterScreen").style.display = "block";
+
+  document.body.style.overflowY = "auto";
+
+  window.scrollTo(0,0);
+
+  setInterval(createHeart,500);
+
+}
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "floating-heart";
+
+  heart.innerHTML = ["❤️","💗","💕","🌷","✨"][
+    Math.floor(Math.random()*5)
+  ];
+
+  heart.style.left = Math.random()*100 + "vw";
+
+  heart.style.fontSize = (15+Math.random()*20)+"px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),6000);
+
+}
+
+</script>
+
+</body>
+</html>
